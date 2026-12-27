@@ -1,0 +1,31 @@
+{
+  "calibration": {
+    "tokens": {
+      "web": 700000,
+      "math": 150000,
+      "science": 150000
+    },
+    "documents": {
+      "web": 1958,
+      "math": 368,
+      "science": 293
+    },
+    "sha256": "46cc0913f525739230faffeec963b1afc29a84072c955f4f5087f7ce446e58da",
+    "old_domain_token_prefixes_preserved": true
+  },
+  "eval": {
+    "tokens": {
+      "web": 175000,
+      "math": 37500,
+      "science": 37500
+    },
+    "documents": {
+      "web": 516,
+      "math": 95,
+      "science": 74
+    },
+    "sha256": "4bc1bb420fd01d993050633da9354f6f6c3fcfb2ad51d3438b1df9b9c92efb92",
+    "old_domain_token_prefixes_preserved": true
+  },
+  "calibration_eval_document_overlap": 0
+}

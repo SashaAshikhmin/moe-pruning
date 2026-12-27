@@ -1,0 +1,26 @@
+{
+  "output": "runs/benchmarks",
+  "hf_home": ".cache/huggingface",
+  "batch_size": "auto",
+  "tasks": {
+    "arc_easy": 25,
+    "arc_challenge": 25,
+    "winogrande": 5,
+    "hellaswag": 10
+  },
+  "models": {
+    "baseline": "models/LFM2.5-8B-A1B-Base",
+    "abs-25": "runs/lfm-uniform/abs-25",
+    "token-25": "runs/lfm-uniform/token-25",
+    "frequency-25": "runs/lfm-uniform/frequency-25",
+    "reap-25": "runs/lfm-uniform/reap-25",
+    "hope-25": "runs/lfm-uniform/hope-25",
+    "abs-50": "runs/lfm-uniform/abs-50",
+    "token-50": "runs/lfm-uniform/token-50",
+    "frequency-50": "runs/lfm-uniform/frequency-50",
+    "reap-50": "runs/lfm-uniform/reap-50",
+    "hope-50": "runs/lfm-uniform/hope-50"
+  },
+  "max_batch_size": 16,
+  "offline": false
+}

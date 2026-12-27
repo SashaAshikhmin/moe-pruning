@@ -1,0 +1,15 @@
+/moe-pruning-project/
+/moe-pruning-code-and-reports-*.zip
+/.cache/
+/.venv/
+/data/
+/models/
+/runs/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key

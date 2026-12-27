@@ -1,0 +1,29 @@
+[
+  {
+    "path": "HuggingFaceFW/fineweb",
+    "name": "sample-10BT",
+    "domain": "web",
+    "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+    "calibration_tokens": 700000,
+    "eval_tokens": 175000,
+    "max_document_tokens": 512
+  },
+  {
+    "path": "open-web-math/open-web-math",
+    "name": "default",
+    "domain": "math",
+    "revision": "fde8ef8de2300f5e778f56261843dab89f230815",
+    "calibration_tokens": 150000,
+    "eval_tokens": 37500,
+    "max_document_tokens": 512
+  },
+  {
+    "path": "common-pile/arxiv_papers_filtered",
+    "name": "default",
+    "domain": "science",
+    "revision": "033cf7f53f9b348deec868c1a5a48484f3ee9e52",
+    "calibration_tokens": 150000,
+    "eval_tokens": 37500,
+    "max_document_tokens": 512
+  }
+]

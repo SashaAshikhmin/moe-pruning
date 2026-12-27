@@ -1,0 +1,38 @@
+{
+  "arguments": {
+    "chunk_size": 512,
+    "resume": false
+  },
+  "versions": {
+    "torch": "2.8.0a0+5228986c39.nv25.6",
+    "transformers": "5.9.0",
+    "datasets": "3.6.0",
+    "accelerate": "1.15.0"
+  },
+  "data_sha256": {
+    "calibration": "46cc0913f525739230faffeec963b1afc29a84072c955f4f5087f7ce446e58da",
+    "dev": "4bc1bb420fd01d993050633da9354f6f6c3fcfb2ad51d3438b1df9b9c92efb92"
+  },
+  "gpu": "NVIDIA A100",
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "experts": "eager",
+  "code_sha256": {
+    "moe_pruning/__init__.py": "833b05ccf65a7a65ee9852113db73e8992eeb09be04d0bd5a88c928ac412b502",
+    "moe_pruning/adapters.py": "03969b5cf9ad9953d5672a128f733deb5ffc7723a90d38d7539745bf045fe6bb",
+    "moe_pruning/scores.py": "8576b572df68972f488125f0e0be50790ccb48359c309614095ffe5462d41dc4",
+    "moe_pruning/runtime.py": "8420bc4e784413481f1b13787f3cb6420a4c02e34aedb2a5968da4dde6dd526a",
+    "moe_pruning/data.py": "82b69e0834e6a7836778354b719ce9f29f03c2975c4692274930dcb303eed1ff",
+    "moe_pruning/cli.py": "94ba8ffe05998b452907cf126c4414ecbdf28eb24c60672b54317226c88e17f0",
+    "moe_pruning/experiments.py": "6efed8860da10bd8b4800352d5ac1f38c89e457bce99263efad13619942e7a13",
+    "scripts/cpu_smoke.py": "c232b539f3931a57610f721910fd3d18a3afe02095fd16f5c6e93f581dd6dfd5",
+    "scripts/lfm_gpu_check.py": "69d803cf103b6f4f377fcc255af556f45bc066ebbc1b7666057a26d470a47256",
+    "scripts/lfm_pilot.py": "b6c1a982ca7fb2ce23332be741894d9333f97937465ef020fd7dbcc03bc297b8"
+  },
+  "model_config_sha256": "95073c73f8c3e2ff746a562cf5953059859db53620ebfe6f575430f6567e5aa3",
+  "source": {
+    "model": "LiquidAI/LFM2.5-8B-A1B-Base",
+    "revision": "6cfb83b04b0f0f12a64cb38ab553275d3ffe95d8",
+    "repository_bytes": 16953941153
+  }
+}
